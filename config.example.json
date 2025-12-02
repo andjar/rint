@@ -1,0 +1,30 @@
+{
+  "api_url": "https://api.inaturalist.org/v1",
+  "user_id": "YOUR_USERNAME_OR_ID",
+  "access_token": "YOUR_JWT_OR_OAUTH_TOKEN",
+  "annotation_ids": {
+    "alive_attribute_id": null,
+    "alive_value_id": null,
+    "organism_attribute_id": null,
+    "organism_value_id": null
+  },
+  "field_ids": {
+    "banded_field_id": null,
+    "banding_assessed_field_id": null
+  },
+  "target_species_id": null,
+  "target_place_id": null,
+  "gallery": {
+    "output_dir": "hugo-gallery",
+    "exclude_field_id": null,
+    "image_size": "large",
+    "albums": {
+      "by_country": true,
+      "by_iconic_taxon": true,
+      "by_year": false
+    },
+    "site_title": "Nature Photography",
+    "site_description": "A collection of wildlife photographs from iNaturalist"
+  }
+}
+
